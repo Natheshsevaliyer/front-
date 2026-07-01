@@ -1,0 +1,51 @@
+/* Dashboard.css */
+.statCard {
+  border-radius: 16px;
+}
+
+.statRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-content {
+  margin-left: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconBlue {
+  background-color: #bfdbfe;
+}
+
+.iconYellow {
+  background-color: #fef3c7;
+}
+
+.iconPurple {
+  background-color: #ede9fe;
+}
+
+.iconGreen {
+  background-color: #dcfce7;
+}
+.statCard.ant-card-hoverable {
+  cursor: default !important;
+}
+.statValue { font-size: 24px; font-weight: 700; }
+.statPink { color: #eb25bd; }
+.statYellow { color: #f59e0b; }
+.statPurple { color: #8b5cf6; }
+.stat-subtext { font-size: 18px; }
+.card-rounded { border-radius: 16px; }
+.cursor-pointer { cursor: pointer; }

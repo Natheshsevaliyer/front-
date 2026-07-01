@@ -1,0 +1,178 @@
+/* ================= CARD ================= */
+
+.update-card {
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* ================= FIELD ================= */
+
+.update-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.update-field label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* ================= DATE PICKER ================= */
+
+.update-date {
+  width: 100%;
+  height: 44px;
+  border-radius: 10px !important;
+}
+
+.update-date input {
+  font-weight: 500;
+  color: #111827;
+}
+/* ================= FETCH BUTTON ================= */
+.update-fetch-btn {
+  width: 100%;
+  height: 44px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  color: #fff !important;
+  background: linear-gradient(100deg, #000000fa, #3b3b3b, #4c4b4ba7);
+  /* box-shadow: 0 6px 16px rgba(99, 102, 241, 0.35); */
+  transition: all 0.25s ease;
+}
+
+.update-fetch-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: none !important;
+  border:none !important;
+  color:'#fff'!important;
+}
+
+.update-fetch-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.update-fetch-btn:focus,
+.update-fetch-btn:focus-visible {
+  border: none !important;
+  outline: none !important;
+  /* box-shadow: 0 6px 16px rgba(99, 102, 241, 0.35); */
+}
+
+/* ================= UPDATE STATUS BUTTON ================= */
+
+.update-status-btn {
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #fff !important;
+  border: none;
+
+  background: linear-gradient(100deg, #000000fa, #3b3b3b, #4c4b4ba7);
+
+  /* box-shadow: 0 6px 14px rgba(34, 197, 94, 0.35); */
+}
+
+/* Keep same gradient during loading */
+.update-status-btn.ant-btn-loading {
+  background: linear-gradient(100deg, #000000fa, #3b3b3b, #4c4b4ba7) !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+/* Spinner color white */
+.update-status-btn.ant-btn-loading .ant-btn-loading-icon {
+  color: #fff !important;
+}
+
+/* Remove primary blue border on hover */
+.update-status-btn.ant-btn:hover,
+.update-status-btn.ant-btn:focus,
+.update-status-btn.ant-btn:active {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: linear-gradient(100deg, #000000fa, #3b3b3b, #4c4b4ba7) !important;
+  color: #fff !important;
+}
+
+/* ================= ERROR ================= */
+
+.update-error {
+  margin-top: 16px;
+  border-radius: 10px;
+}
+
+/* ================= MODAL ================= */
+
+.update-modal .ant-modal-content {
+  border-radius: 16px;
+  padding: 22px;
+}
+
+/* ================= STATUS OPTION ================= */
+
+.status-option {
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 1px solid #e5e7eb;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.status-option:hover {
+  background: #f9fafb;
+}
+
+.status-option.active {
+  border: 2px solid #2563eb;
+  background: #eff6ff;
+}
+/* ===== UPDATE TRACK – BLACK HOVER CHECKBOX ===== */
+
+.update-track-page .ant-checkbox-inner {
+  /* width:18px;
+  height:19px; */
+  border-radius: 50%;
+}
+
+/* Checked */
+.update-track-page .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #000;
+  border-color: #000;
+}
+
+.update-track-page .ant-checkbox-checked .ant-checkbox-inner::after {
+  border-color: #fff;
+}
+
+/* Indeterminate */
+.update-track-page .ant-checkbox-indeterminate .ant-checkbox-inner {
+  background-color: #000;
+  border-color: #000;
+}
+
+.update-track-page .ant-checkbox-indeterminate .ant-checkbox-inner::after {
+  background-color: #fff;
+  border: none;
+}
+
+/* 🔥 Hover – ALWAYS black (no primary, no transparent) */
+.update-track-page
+.ant-checkbox:hover .ant-checkbox-inner,
+.update-track-page
+.ant-checkbox-wrapper:hover .ant-checkbox-inner {
+  border-color: #000 !important;
+  background-color: #000 !important;
+}
+
+/* Focus blue ring remove */
+.update-track-page
+.ant-checkbox-input:focus + .ant-checkbox-inner {
+  box-shadow: none !important;
+}

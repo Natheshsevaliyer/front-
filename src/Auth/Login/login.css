@@ -1,0 +1,16 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+.login-left {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (max-width: 992px) {
+  .login-left {
+    display: none;
+  }
+}
